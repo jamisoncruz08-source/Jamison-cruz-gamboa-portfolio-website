@@ -2,9 +2,12 @@
 
 Cybersecurity, embedded systems, robotics, and space technology projects.
 
-**[View Live Portfolio](https://jamisoncruz08-source.github.io/Jamison-cruz-gamboa-portfolio-website/)**
+## Live pages
 
-[View Professional Portfolio](https://jamisoncruz08-source.github.io/Jamison-cruz-gamboa-portfolio-website/government.html)
+- [Technical Portfolio](https://jamisoncruz08-source.github.io/Jamison-cruz-gamboa-portfolio-website/index.html)
+- [Professional Portfolio](https://jamisoncruz08-source.github.io/Jamison-cruz-gamboa-portfolio-website/government.html)
+- [Résumé](https://jamisoncruz08-source.github.io/Jamison-cruz-gamboa-portfolio-website/resume.html)
+- [Download Résumé PDF](https://jamisoncruz08-source.github.io/Jamison-cruz-gamboa-portfolio-website/resume.pdf)
 
 [View Professional Resume](https://jamisoncruz08-source.github.io/Jamison-cruz-gamboa-portfolio-website/government.html](https://jamisoncruz08-source.github.io/Jamison-cruz-gamboa-portfolio-website/resume.html))
 
@@ -21,6 +24,8 @@ The portfolio also includes the NASA Space Research Toolkit, Batman’s Chemical
 
 - `index.html` — Technical portfolio with expandable project descriptions.
 - `government.html` — Professional, print-friendly portfolio.
+- `resume.html` — Online résumé.
+- `resume.pdf` — Downloadable résumé.
 
 The site uses HTML and CSS and is hosted with GitHub Pages.
 
