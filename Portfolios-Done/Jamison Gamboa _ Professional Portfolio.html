@@ -1,5 +1,4 @@
 <!DOCTYPE html>
-<!-- saved from url=(0136)http://localhost:63342/Portfolio/Portfolio%20Version%202%20-%20Government.html?_ijt=1vrac7d39lvdbl7phgkg3nlvt6&_ij_reload=RELOAD_ON_SAVE -->
 <html lang="en" xmlns="http://www.w3.org/1999/html"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -35,7 +34,7 @@ footer{margin-top:28px;border-top:1px solid #d2d9e0;padding-top:12px;color:#5060
 <div class="contact">Colorado Springs, CO · <a href="tel:+17192003805">(719) 200-3805</a> · <a href="mailto:Jgamboa08@gmail.com">Jgamboa08@gmail.com</a><br>
 <a href="https://github.com/jamisoncruz08-source">GitHub</a> · <a href="https://www.linkedin.com/in/jamison-gamboa-92354b2ba/">LinkedIn</a> ·  U.S Citizen/ Clearance eligible  </div>
 </header>
-<nav aria-label="Portfolio sections"><a href="http://localhost:63342/Portfolio/Portfolio%20Version%202%20-%20Government.html?_ijt=1vrac7d39lvdbl7phgkg3nlvt6&amp;_ij_reload=RELOAD_ON_SAVE#summary">Summary</a><a href="http://localhost:63342/Portfolio/Portfolio%20Version%202%20-%20Government.html?_ijt=1vrac7d39lvdbl7phgkg3nlvt6&amp;_ij_reload=RELOAD_ON_SAVE#education">Education</a><a href="http://localhost:63342/Portfolio/Portfolio%20Version%202%20-%20Government.html?_ijt=1vrac7d39lvdbl7phgkg3nlvt6&amp;_ij_reload=RELOAD_ON_SAVE#projects">Projects</a><a href="http://localhost:63342/Portfolio/Portfolio%20Version%202%20-%20Government.html?_ijt=1vrac7d39lvdbl7phgkg3nlvt6&amp;_ij_reload=RELOAD_ON_SAVE#experience">Experience</a><a href="http://localhost:63342/Portfolio/Portfolio%20Version%202%20-%20Government.html?_ijt=1vrac7d39lvdbl7phgkg3nlvt6&amp;_ij_reload=RELOAD_ON_SAVE#skills">Skills</a></nav>
+<nav aria-label="Portfolio sections"><a href="#summary">Summary</a><a href="#education">Education</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a></nav>
 <section id="summary">
 <h2>Professional Summary</h2>
 <p>Cybersecurity student with hands-on experience in Python development, embedded systems, network monitoring, and robotics. Develops technical prototypes that integrate software, sensors, and hardware. Experience includes space technology projects, research proposal preparation, and team leadership.</p>
@@ -74,40 +73,4 @@ footer{margin-top:28px;border-top:1px solid #d2d9e0;padding-top:12px;color:#5060
 
 
 
-<script>
-(function() {
-  var ws = new WebSocket('ws://' + window.location.host + 
-             '/jb-server-page?reloadMode=RELOAD_ON_SAVE&'+
-             'referrer=' + encodeURIComponent(window.location.pathname));
-  ws.onmessage = function (msg) {
-      if (msg.data === 'reload') {
-          window.location.reload();
-      }
-      if (msg.data.startsWith('update-css ')) {
-          var messageId = msg.data.substring(11);
-          var links = document.getElementsByTagName('link');
-          for (var i = 0; i < links.length; i++) {
-              var link = links[i];
-              if (link.rel !== 'stylesheet') continue;
-              var clonedLink = link.cloneNode(true);
-              var newHref = link.href.replace(/(&|\?)jbUpdateLinksId=\d+/, "$1jbUpdateLinksId=" + messageId);
-              if (newHref !== link.href) {
-                clonedLink.href = newHref;
-              }
-              else {
-                var indexOfQuest = newHref.indexOf('?');
-                if (indexOfQuest >= 0) {
-                  // to support ?foo#hash 
-                  clonedLink.href = newHref.substring(0, indexOfQuest + 1) + 'jbUpdateLinksId=' + messageId + '&' + 
-                                    newHref.substring(indexOfQuest + 1);
-                }
-                else {
-                  clonedLink.href += '?' + 'jbUpdateLinksId=' + messageId;
-                }
-              }
-              link.replaceWith(clonedLink);
-          }
-      }
-  };
-})();
-</script></body></html>
+</body></html>
