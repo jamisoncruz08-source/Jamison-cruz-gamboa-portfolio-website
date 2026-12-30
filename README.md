@@ -6,6 +6,9 @@ Cybersecurity, embedded systems, robotics, and space technology projects.
 
 [View Professional Portfolio](https://jamisoncruz08-source.github.io/Jamison-cruz-gamboa-portfolio-website/government.html)
 
+[View Professional Resume](https://jamisoncruz08-source.github.io/Jamison-cruz-gamboa-portfolio-website/government.html](https://jamisoncruz08-source.github.io/Jamison-cruz-gamboa-portfolio-website/resume.html))
+
+
 ## Featured projects
 
 - **space_tracker.py** — Satellite tracking with Python, Arduino, CelesTrak data, and SGP4 propagation.
