@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jamison Gamboa | Technical Portfolio</title>
+<style>
+:root{color-scheme:dark;--bg:#0c1422;--panel:#152235;--text:#eef4fa;--muted:#b2c2d3;--accent:#71dfcf;--line:#304257}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+.wrap{width:min(1080px,92%);margin:auto}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:22px 0;border-bottom:1px solid var(--line)}
+.brand{font-weight:750;letter-spacing:.05em}
+nav .links{display:flex;gap:20px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--muted);font-size:.92rem}
+header{padding:64px 0 48px;background:radial-gradient(ellipse at 90% 0%,#183b49 0%,transparent 56%)}
+.eyebrow{color:var(--accent);font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700}
+h1,h2,h3,p{margin-top:0}
+h1{font-size:clamp(2.6rem,7vw,5rem);line-height:1.06;letter-spacing:-.055em;margin:12px 0 18px}
+h2{font-size:clamp(1.65rem,3vw,2.2rem);letter-spacing:-.035em;margin-bottom:20px}
+h3{font-size:1.25rem;line-height:1.3;margin-bottom:8px}
+.lead{font-size:1.15rem;max-width:720px;color:var(--muted)}
+.contact,.tags{display:flex;flex-wrap:wrap;gap:9px}
+.contact a,.tag{border:1px solid var(--line);border-radius:999px;padding:6px 13px;text-decoration:none}
+.contact a:hover,nav a:hover{color:var(--accent);border-color:var(--accent)}
+section{padding:36px 0;border-top:1px solid var(--line);scroll-margin-top:12px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px}
+.meta{color:var(--accent);font-size:.82rem;font-weight:650;margin-bottom:12px}
+.card p,.card li,.detail{color:var(--muted)}
+ul{padding-left:21px;margin:8px 0 0}
+li+li{margin-top:6px}
+.tag{font-size:.8rem;color:var(--muted);padding:4px 10px}
+.tags{margin-top:18px}
+footer{padding:28px 0;color:var(--muted);border-top:1px solid var(--line);font-size:.9rem}
+@media(max-width:700px){.grid{grid-template-columns:1fr}header{padding:38px 0}.card{padding:18px}nav .links{gap:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+details{margin:12px 0;color:var(--muted)}summary{cursor:pointer;color:var(--accent);font-size:.92rem}details p{margin:10px 0}</style>
+</head>
+<body>
+<header>
+<div class="wrap">
+<nav aria-label="Main navigation"><span class="brand">JG / Portfolio</span><div class="links"><a href="#projects">Projects</a><a href="#background">Background</a><a href="#skills">Skills</a></div></nav>
+<div style="padding-top:42px">
+<div class="eyebrow">Technical portfolio</div>
+<h1>Jamison Gamboa</h1>
+<p class="lead">Cybersecurity student building projects across embedded systems, robotics, network security, and space technology.</p>
+<p class="detail">Colorado Springs, CO</p>
+<div class="contact">
+<a href="mailto:Jgamboa08@gmail.com">Email</a>
+<a href="tel:+17192003805">Call</a>
+<a href="https://github.com/jamisoncruz08-source">GitHub</a>
+<a href="https://www.linkedin.com/in/jamison-gamboa-92354b2ba/">LinkedIn</a>
+</div>
+</div>
+</div>
+</header>
+<main class="wrap">
+<section id="projects"><div class="eyebrow">Selected work</div><h2>Featured projects</h2><div class="grid"><article class="card"><div class="meta">June 2026 – Present</div><h3>space_tracker.py</h3><p>Built a satellite tracker using Python, Arduino, and SGP4 to calculate and display real-time positions from CelesTrak data. A portable ESP8266 version is also being explored.</p><details><summary>Project details</summary><p>Developed a satellite tracking system combining Python, Arduino, and embedded C++ to calculate and display real-time satellite positions. The project uses CelesTrak orbital data and SGP4 propagation to track latitude, longitude, altitude, azimuth, and elevation. A rotary encoder and LCD provide interactive navigation. The project also explores a portable ESP8266 version with Wi-Fi connectivity and offline data caching, highlighting skills in embedded systems, orbital computation, and hardware-software integration.</p></details><div class="tags"><span class="tag">Python</span><span class="tag">Arduino</span><span class="tag">APIs</span></div></article><article class="card"><div class="meta">August 2026 – November 2026</div><h3>PYShield</h3><p>Built a Python intrusion detection system with Scapy and Rich for live network monitoring, PCAP analysis, and MITRE ATT&amp;CK mapping.</p><details><summary>Project details</summary><p><strong>PYShield</strong> is a Python-based intrusion detection system (IDS) that monitors network traffic in real time, detects suspicious activity, and maps security events to MITRE ATT&amp;CK. Built with Scapy and Rich, it features a live terminal dashboard, structured event logging, PCAP analysis, and optional Windows Firewall integration. The project demonstrates practical skills in network security, threat detection, and Python development.</p></details><div class="tags"><span class="tag">Python</span><span class="tag">Network security</span><span class="tag">PCAP</span></div></article><article class="card"><div class="meta">August 2026 – Present</div><h3>DEMOSAT | Wearable Robotic Arm Controller</h3><p>Designed a wireless glove controller for a 3D-printed robotic arm using ESP32-S3, an MPU sensor, and ESP-NOW. Three flex sensors are being integrated for gripper and base control.</p><details><summary>Project details</summary><p>I designed a wireless glove controller for a 3D printed robotic arm. The project uses an ESP32-S3, an MPU motion sensor, and ESP-NOW communication to translate wrist movements into robotic arm motion. I’m integrating three flex sensors to control the gripper and base rotation. This project combines embedded programming, electronics, robotics, and mechanical design.</p></details><div class="tags"><span class="tag">ESP32-S3</span><span class="tag">Robotics</span><span class="tag">Sensors</span></div></article></div><h2 style="margin-top:32px">Additional projects</h2><div class="grid"><article class="card"><div class="meta">Space technology · Software</div><h3>NASA Space Research Toolkit</h3><p>Built a Python research application for exploring exoplanets and Galileo mission data, with visualizations and CSV exports.</p><details><summary>Project details</summary><p>The <strong>NASA Space Research Toolkit</strong> is a Python-based scientific research application designed to explore exoplanets and Galileo mission data using publicly available NASA datasets.</p>
+<p>The toolkit features interactive exoplanet searches, planetary comparisons, scientific visualizations, CSV exports, and NASA imagery integration. It also includes a Galileo UV research module for browsing observations and downloading raw scientific data.</p>
+<p>Built with Python, Rich, Requests, and Matplotlib, the project combines API integration, scientific data exploration, modular software architecture, and Git version control.</p>
+<p>This project reflects my passion for technology, space science, and building practical software using real-world data.</p></details><div class="tags"><span class="tag">NASA data</span><span class="tag">Research</span></div></article><article class="card"><div class="meta">Chemical informatics · Python</div><h3>Batman’s Chemical Analysis Tool</h3><p>Developed a desktop application with Python, PySide6, and RDKit for 3D molecular visualization and compound comparison.</p><details><summary>Project details</summary><p>A Batman-inspired desktop application built with Python, PySide6, and RDKit for exploring molecular structures and chemical properties. Featuring interactive 3D molecular visualization, PubChem integration, automated descriptor calculations, and compound comparison, the project combines cheminformatics with custom GUI development.</p></details><div class="tags"><span class="tag">Python</span><span class="tag">RDKit</span></div></article><article class="card"><div class="meta">August 2026 – November 2026</div><h3>SSEP Mission 22</h3><p>Prepared a spaceflight research proposal, contributing to materials selection, fluid handling, and post-flight analysis planning.</p><details><summary>Project details</summary><p>Prepared a scientific research proposal for the Student Spaceflight Experiments Program.</p>
+<ul><li>Contributed to materials selection, sample dimensions, and fluid handling.</li><li>Planned crew interaction procedures and post-flight sample analysis.</li></ul></details><div class="tags"><span class="tag">Research</span><span class="tag">Experiment design</span></div></article></div></section>
+<section id="background">
+<div class="eyebrow">Experience</div><h2>Education &amp; leadership</h2>
+<div class="grid">
+<article class="card"><h3>Pikes Peak State College</h3><p>Associate of Applied Science in Cybersecurity</p><div class="meta">June 2026 – Present · Expected May 2029</div><p>Coursework includes CNG 1013 Principles of Information Assurance.</p></article>
+<article class="card"><h3>Experience &amp; affiliations</h3><ul><li>Lowe’s, Plumbing Sales Associate · August 2026 – Present</li><li>EL Pomar Foundation, Emerging Leaders Development member · June 2026 – Present</li><li>SSEP Mission 22 team lead · August 2026 – November 2026</li><li>Harrison High School goalkeeper · 2022 – 2023</li></ul></article>
+</div>
+</section>
+<section id="skills"><div class="eyebrow">Capabilities</div><h2>Technical skills</h2><h3 style="margin-top:20px">Programming &amp; Software</h3><div class="tags"><span class="tag">Python</span><span class="tag">C++</span><span class="tag">Git &amp; GitHub</span><span class="tag">REST APIs</span><span class="tag">PySide6 / Qt 6</span><span class="tag">Multithreading</span></div><h3 style="margin-top:20px">Cybersecurity</h3><div class="tags"><span class="tag">Intrusion Detection</span><span class="tag">Scapy / PCAP Analysis</span><span class="tag">MITRE ATT&amp;CK</span><span class="tag">Windows Firewall Integration</span></div><h3 style="margin-top:20px">Cheminformatics</h3><div class="tags"><span class="tag">RDKit</span><span class="tag">3D Molecular Visualization</span><span class="tag">Molecular Descriptors</span><span class="tag">PubChemPy</span></div><h3 style="margin-top:20px">Embedded Systems</h3><div class="tags"><span class="tag">Arduino</span><span class="tag">ESP32</span><span class="tag">Sensor Integration</span><span class="tag">Wireless Communication</span><span class="tag">Robotics</span></div></section>
+</main>
+<footer><div class="wrap">Jamison Gamboa · Colorado Springs, CO</div></footer>
+</body>
+</html>
+
+
+
+
+
+
+
