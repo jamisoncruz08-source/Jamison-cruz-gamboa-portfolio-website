@@ -9,7 +9,6 @@ Cybersecurity, embedded systems, robotics, and space technology projects.
 - [Résumé](https://jamisoncruz08-source.github.io/Jamison-cruz-gamboa-portfolio-website/resume.html)
 - [Download Résumé PDF](https://jamisoncruz08-source.github.io/Jamison-cruz-gamboa-portfolio-website/resume.pdf)
 
-[View Professional Resume](https://jamisoncruz08-source.github.io/Jamison-cruz-gamboa-portfolio-website/government.html](https://jamisoncruz08-source.github.io/Jamison-cruz-gamboa-portfolio-website/resume.html))
 
 
 ## Featured projects
@@ -32,3 +31,10 @@ The site uses HTML and CSS and is hosted with GitHub Pages.
 ## Contact
 
 [LinkedIn](https://www.linkedin.com/in/jamison-gamboa-92354b2ba/) · [GitHub](https://github.com/jamisoncruz08-source)
+
+## Publishing
+
+The public site contains the three HTML pages, the PDF, and approved assets.
+Run `python scripts/build_site.py --build` to validate and assemble `_site`.
+In GitHub repository Settings → Pages, choose GitHub Actions as the source.
+The workflow publishes the validated files when changes reach `main`.
